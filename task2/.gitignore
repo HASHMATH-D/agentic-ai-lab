@@ -1,0 +1,4 @@
+.env
+leaddesk.db
+bills/
+__pycache__/
